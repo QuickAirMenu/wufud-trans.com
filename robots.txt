@@ -1,0 +1,8 @@
+
+User-agent: *
+Allow: /
+
+User-agent: *
+Disallow: /wp-admin/
+
+Sitemap: https://wufud-trans.com/sitemap.xml
